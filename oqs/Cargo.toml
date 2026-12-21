@@ -13,7 +13,7 @@ license = "MIT OR Apache-2.0"
 libc = "0.2"
 cstr_core = { version = "0.2", default-features = false, features = ["alloc"] }
 serde = { version = "1.0", optional = true, default-features = false, features = ["derive", "alloc"] }
-signature = { version = "2.2.0", optional = true }
+signature = { version = "3.0.0", optional = true }
 
 [dependencies.oqs-sys]
 path = "../oqs-sys"
